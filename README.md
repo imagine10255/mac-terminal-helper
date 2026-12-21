@@ -23,7 +23,7 @@ export PATH=/opt/homebrew/bin:$PATH
 就可以了。接著可以輸入以下指令確認是否有安裝成功：
 
 ```bash
-$ brew --version
+brew --version
 ```
 
 ### STEP2 安裝 iTerm2
@@ -46,13 +46,13 @@ iTerm2 是一個可以用來取代 MAC 原生終端機的工具，擁有許多�
 ZSH 是用來取代 BASH 的一種工具，打開 Terminal 輸入：
 
 ```bash
-$ brew install zsh zsh-completions
+brew install zsh zsh-completions
 ```
 
 透過以下程式碼可以確認是否安裝成功：
 
 ```bash
-$ zsh --version
+zsh --version
 ```
 
 預設終端機窗口改為 ZSH
@@ -60,7 +60,7 @@ $ zsh --version
 將ZSH加入到設定白名單
 
 ```bash
-$ sudo vim /etc/shells
+sudo vim /etc/shells
 ```
 
 最下面加入
@@ -72,13 +72,13 @@ $ sudo vim /etc/shells
 將 Shell 預設窗口從 BASH 改成 ZSH，只需在終端機輸入：
 
 ```bash
-$ chsh -s $(which zsh)
+chsh -s $(which zsh)
 ```
 
 接著關閉 Terminal 後再次開啟，確認是否更改成功，輸入：
 
 ```bash
-$ echo $SHELL
+echo $SHELL
 ```
 
 如果成功更改的話，應該會出現 /opt/homebrew/bin/zsh
@@ -93,7 +93,7 @@ Oh My Zsh 是一個用來管理 ZSH 設定檔（configuration）的框架，提�
 要安裝 Oh My Zsh 只需在終端機輸入：
 
 ```bash
-$ sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 ```
 
 使用 Oh My Zsh
@@ -101,7 +101,7 @@ $ sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools
 接下來我們要套用主題，一樣在終端機輸入：
 
 ```bash
-$ open ~/.zshrc
+open ~/.zshrc
 ```
 
 接著會打開 zsh 的設定檔，找到 ZSH_THEME=”…”，將這段的內容直接替換成
@@ -137,13 +137,13 @@ Auto suggestions (for Oh My Zsh)
 並且移動到 ZSH_CUSTOM/plugins/zsh-autosuggestions
 
 ```bash
-$ mv $file $ZSH_CUSTOM/plugins/zsh-autosuggestions
+mv $file $ZSH_CUSTOM/plugins/zsh-autosuggestions
 ```
 
 打開 ZSH 設定檔：
 
 ```bash
-$ open ~/.zshrc
+open ~/.zshrc
 ```
 
 找到 plugins = “” 的地方，在 plugins 的欄位中加入”zsh-autosuggestion”後存檔：
@@ -157,7 +157,7 @@ plugins=(git zsh-autosuggestions)
 有時候你的背景色和提是的文字會太過接近，以致於你看不到 autosuggestions 的文字，這時候需要去設定顯示的文字。一樣先在終端機輸入以下文字，以開啟設定檔：
 
 ```
-$ vim $ZSH_CUSTOM/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
+vim $ZSH_CUSTOM/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 ```
 
 打開設定檔後，在文件中找到這行（預設會是 fg=8），這就是給終端機所使用的256色碼，你可以改成自己喜歡的顏色，這裡我用 fg=240 感覺比較合適。
@@ -181,7 +181,7 @@ ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=240'
 打開 ZSH 設定檔：
 
 ```
-$ open ~/.zshrc
+open ~/.zshrc
 ```
 
 找個地方加入下面這段，DEFAULT_USER 中 “yourname” 要填的是你使用者的名稱，如果不知道使用者的名稱的話，可以在終端機輸入 whoami 查看
@@ -205,19 +205,19 @@ export PATH=/opt/homebrew/bin:$PATH
 在終端機輸入下面這段，下載 Syntax Highlighting：
 
 ```
-$ brew install zsh-syntax-highlighting
+brew install zsh-syntax-highlighting
 ```
 
 接著一樣打開 ZSH 設定檔：
 
 ```
-$ open ~/.zshrc
+open ~/.zshrc
 ```
 
 在設定檔的最下面加上這段
 
 ```
-$ source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 ```
 
 
