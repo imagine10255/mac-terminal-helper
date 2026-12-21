@@ -10,7 +10,7 @@ Homebrew 是 Mac OSX 上的的套件管理工具，是方便安裝管理 OSX 裡
 Homebrew 的安裝只需要打開終端機，輸入：
 
 ```bash
-$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
 建立 ~/.zshrc 或 ~/.bashrc with at the end of file:
